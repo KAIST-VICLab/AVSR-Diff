@@ -1,0 +1,12 @@
+accelerate launch --num_processes 4 train_stage1.py \
+  --dataset_config_path configs/reds_stage1.yaml \
+  --output_dir experiments/stage1 \
+  --train_batch_size 8 \
+  --learning_rate 5e-5 \
+  --lr_scheduler constant_with_warmup \
+  --lr_warmup_steps 1000 \
+  --max_train_steps 30000 \
+  --dataloader_num_workers 4 \
+  --gradient_checkpointing \
+  --enable_xformers_memory_efficient_attention \
+  --resume_from_checkpoint latest

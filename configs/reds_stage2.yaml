@@ -1,0 +1,10 @@
+dataset:
+  train:
+    dataroot_gt: datasets/REDS/train_sharp
+    dataroot_lq: datasets/REDS/train_sharp_bicubic/X4
+    meta_info_file: configs/meta_info_REDS_train.txt
+    num_frame: 8
+    gt_size: 384
+    scale: 4
+    use_hflip: true
+    use_rot: false
