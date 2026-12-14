@@ -91,6 +91,8 @@ pip install -r requirements.txt
 
 All weights, including the SD×4 Upscaler components from [StableVSR](https://huggingface.co/claudiom4sir/StableVSR), are in our Hugging Face repository: [https://huggingface.co/ghyouk/AVSR-Diff](https://huggingface.co/ghyouk/AVSR-Diff)
 
+They are downloaded automatically on the first run. To keep a local copy instead, download them and pass `--model_path checkpoints`:
+
 ```bash
 hf download ghyouk/AVSR-Diff --local-dir checkpoints
 ```
@@ -126,7 +128,7 @@ python inference.py --input_dir datasets/REDS4/LR/X4 --output_dir results/REDS4_
 - `--latent_dir` saves the Stage-1 latents and reuses them when they exist. Stage 1 does not depend on the scale, so the same latents can be decoded at several scales.
 - `--tile_size 256` runs Stage 1 on overlapping tiles for large inputs (used for ×2 on REDS4).
 - `--input_dir` is either a folder of frames or a folder of sequences.
-- `--model_path` is `checkpoints` by default; the Hugging Face repo id `ghyouk/AVSR-Diff` also works.
+- `--model_path` is the Hugging Face repo id `ghyouk/AVSR-Diff` by default; a local folder (e.g., `checkpoints`) also works.
 
 ## 📏 Evaluation
 
