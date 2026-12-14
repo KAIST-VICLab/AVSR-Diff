@@ -20,7 +20,7 @@ logger = get_logger(__name__)
 
 def get_parser():
     p = argparse.ArgumentParser()
-    p.add_argument('--pretrained_model_name_or_path', default='checkpoints')
+    p.add_argument('--pretrained_model_name_or_path', default='ghyouk/AVSR-Diff')
     p.add_argument('--dataset_config_path', required=True)
     p.add_argument('--output_dir', required=True)
     p.add_argument('--seed', type=int, default=42)

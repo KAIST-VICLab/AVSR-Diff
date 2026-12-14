@@ -22,7 +22,7 @@ def parse_args():
     p.add_argument('--output_dir', required=True)
     p.add_argument('--scale', type=float, default=4.0)
     p.add_argument('--out_size', type=int, nargs=2, default=None, metavar=('H', 'W'), help='overrides --scale')
-    p.add_argument('--model_path', default='checkpoints', help='local folder or Hugging Face repo id')
+    p.add_argument('--model_path', default='ghyouk/AVSR-Diff', help='Hugging Face repo id or local folder')
     p.add_argument('--num_inference_steps', type=int, default=50)
     p.add_argument('--seed', type=int, default=42)
     p.add_argument('--tile_size', type=int, default=0)
