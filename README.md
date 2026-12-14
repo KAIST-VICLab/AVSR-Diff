@@ -89,7 +89,7 @@ pip install -r requirements.txt
 
 ## 📦 Pretrained Models
 
-All weights, including the SD×4 Upscaler components from [StableVSR](https://huggingface.co/claudiom4sir/StableVSR), are in our Hugging Face repository: [https://huggingface.co/ghyouk/AVSR-Diff](https://huggingface.co/ghyouk/AVSR-Diff)
+All weights are in our Hugging Face repository: [https://huggingface.co/ghyouk/AVSR-Diff](https://huggingface.co/ghyouk/AVSR-Diff)
 
 They are downloaded automatically on the first run. To keep a local copy instead, download them and pass `--model_path checkpoints`:
 
