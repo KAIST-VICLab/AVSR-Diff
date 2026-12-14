@@ -3,8 +3,8 @@
 
 <div>&nbsp;&nbsp;
     <a href='https://geunhyukyouk.github.io/' target='_blank'>Geunhyuk Youk</a><sup>1</sup>&nbsp;
-    <a href='https://sites.google.com/view/jeonghyeokdo' target='_blank'>Jeonghyeok Do</a><sup>1</sup>&nbsp;
-    Dayeon Kim<sup>1</sup>&nbsp;
+    <a href='https://jeonghyeokdo.github.io/' target='_blank'>Jeonghyeok Do</a><sup>1</sup>&nbsp;
+    <a href='https://dayna-k.github.io/' target='_blank'>Dayeon Kim</a><sup>1</sup>&nbsp;
     <a href='https://sites.google.com/view/ozbro/' target='_blank'>Jihyong Oh</a><sup>† 2</sup>&nbsp;
     <a href='https://www.viclab.kaist.ac.kr/' target='_blank'>Munchurl Kim</a><sup>† 1</sup>
 </div>
