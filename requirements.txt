@@ -1,0 +1,14 @@
+torch==2.7.1
+torchvision==0.22.1
+diffusers==0.35.1
+transformers==4.37.2
+accelerate==1.1.0
+xformers==0.0.31.post1
+safetensors
+omegaconf
+opencv-python
+lpips
+pyiqa==0.1.14.1
+torchmetrics
+tensorboard
+tqdm
